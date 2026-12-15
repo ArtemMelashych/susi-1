@@ -1,0 +1,310 @@
+{
+ "dishes/gyoza": {
+  "w": 1400,
+  "h": 906
+ },
+ "dishes/beef-tataki": {
+  "w": 1400,
+  "h": 874
+ },
+ "dishes/sushi-assortment": {
+  "w": 1400,
+  "h": 866
+ },
+ "dishes/shoyu-ramen": {
+  "w": 1400,
+  "h": 977
+ },
+ "dishes/teriyaki-salmon": {
+  "w": 1400,
+  "h": 938
+ },
+ "dishes/tuna-poke": {
+  "w": 1400,
+  "h": 943
+ },
+ "ingredients/beef-raw": {
+  "w": 555,
+  "h": 437
+ },
+ "ingredients/beef-seared": {
+  "w": 586,
+  "h": 453
+ },
+ "ingredients/gyoza-raw": {
+  "w": 493,
+  "h": 446
+ },
+ "ingredients/gyoza-fried": {
+  "w": 526,
+  "h": 432
+ },
+ "ingredients/garlic-clove": {
+  "w": 271,
+  "h": 327
+ },
+ "ingredients/garlic-chips": {
+  "w": 528,
+  "h": 357
+ },
+ "ingredients/scallion": {
+  "w": 541,
+  "h": 376
+ },
+ "ingredients/scallion-rings": {
+  "w": 473,
+  "h": 306
+ },
+ "ingredients/chili-slice": {
+  "w": 322,
+  "h": 255
+ },
+ "ingredients/ginger-root": {
+  "w": 395,
+  "h": 312
+ },
+ "ingredients/microgreen-sprig": {
+  "w": 390,
+  "h": 306
+ },
+ "sauces/chili-oil": {
+  "w": 484,
+  "h": 299
+ },
+ "ingredients/salmon-steak": {
+  "w": 583,
+  "h": 468
+ },
+ "ingredients/salmon-seared": {
+  "w": 619,
+  "h": 435
+ },
+ "ingredients/rice-mound": {
+  "w": 561,
+  "h": 397
+ },
+ "ingredients/bok-choy": {
+  "w": 581,
+  "h": 444
+ },
+ "ingredients/avocado-slices": {
+  "w": 551,
+  "h": 356
+ },
+ "ingredients/edamame": {
+  "w": 500,
+  "h": 336
+ },
+ "ingredients/edamame-small": {
+  "w": 404,
+  "h": 286
+ },
+ "ingredients/tuna-cube-a": {
+  "w": 153,
+  "h": 160
+ },
+ "ingredients/tuna-cubes": {
+  "w": 428,
+  "h": 375
+ },
+ "ingredients/mango-cubes": {
+  "w": 404,
+  "h": 360
+ },
+ "ingredients/tuna-cube-b": {
+  "w": 163,
+  "h": 171
+ },
+ "ingredients/radish-slices": {
+  "w": 400,
+  "h": 317
+ },
+ "ingredients/cucumber-ribbons": {
+  "w": 443,
+  "h": 364
+ },
+ "ingredients/daikon-sticks": {
+  "w": 415,
+  "h": 318
+ },
+ "sauces/teriyaki-drizzle": {
+  "w": 366,
+  "h": 318
+ },
+ "ingredients/nigiri-salmon": {
+  "w": 523,
+  "h": 368
+ },
+ "ingredients/nigiri-tuna": {
+  "w": 513,
+  "h": 361
+ },
+ "ingredients/nigiri-shrimp": {
+  "w": 572,
+  "h": 356
+ },
+ "ingredients/avocado-wedge": {
+  "w": 490,
+  "h": 355
+ },
+ "ingredients/cucumber-stick": {
+  "w": 505,
+  "h": 344
+ },
+ "ingredients/pickled-ginger": {
+  "w": 441,
+  "h": 313
+ },
+ "ingredients/wasabi": {
+  "w": 241,
+  "h": 222
+ },
+ "ingredients/rice-block": {
+  "w": 450,
+  "h": 368
+ },
+ "ingredients/nori-sheet": {
+  "w": 551,
+  "h": 370
+ },
+ "ingredients/ikura": {
+  "w": 382,
+  "h": 292
+ },
+ "ingredients/sesame-pile": {
+  "w": 406,
+  "h": 287
+ },
+ "ingredients/microgreens": {
+  "w": 408,
+  "h": 339
+ },
+ "ingredients/ramen-noodles": {
+  "w": 569,
+  "h": 467
+ },
+ "ingredients/chashu": {
+  "w": 563,
+  "h": 447
+ },
+ "ingredients/egg-halves": {
+  "w": 557,
+  "h": 422
+ },
+ "ingredients/egg-whole": {
+  "w": 326,
+  "h": 335
+ },
+ "ingredients/narutomaki": {
+  "w": 357,
+  "h": 303
+ },
+ "ingredients/menma": {
+  "w": 472,
+  "h": 370
+ },
+ "ingredients/scallion-rings-fine": {
+  "w": 457,
+  "h": 353
+ },
+ "ingredients/nori-square": {
+  "w": 541,
+  "h": 459
+ },
+ "ingredients/shiitake-cap": {
+  "w": 426,
+  "h": 348
+ },
+ "ingredients/shiitake": {
+  "w": 343,
+  "h": 355
+ },
+ "sauces/soy-pool": {
+  "w": 361,
+  "h": 279
+ },
+ "ingredients/kikurage": {
+  "w": 485,
+  "h": 368
+ },
+ "dishes/plate-empty": {
+  "w": 1136,
+  "h": 695
+ },
+ "ingredients/nigiri-salmon-b": {
+  "w": 388,
+  "h": 277
+ },
+ "ingredients/nigiri-tuna-b": {
+  "w": 386,
+  "h": 254
+ },
+ "ingredients/maki-salmon": {
+  "w": 263,
+  "h": 275
+ },
+ "sauces/soy-splash": {
+  "w": 373,
+  "h": 233
+ },
+ "sauces/soy-droplets": {
+  "w": 213,
+  "h": 156
+ },
+ "sauces/soy-splatter": {
+  "w": 303,
+  "h": 283
+ },
+ "sauces/soy-dish": {
+  "w": 419,
+  "h": 295
+ },
+ "ingredients/gari": {
+  "w": 304,
+  "h": 242
+ },
+ "ingredients/wasabi-b": {
+  "w": 176,
+  "h": 162
+ },
+ "chopsticks/stick-a": {
+  "w": 489,
+  "h": 720
+ },
+ "chopsticks/stick-b": {
+  "w": 561,
+  "h": 720
+ },
+ "chopsticks/pair-dark": {
+  "w": 720,
+  "h": 55
+ },
+ "chopsticks/pair-bamboo-rest": {
+  "w": 720,
+  "h": 119
+ },
+ "particles/sesame-0": {
+  "w": 35,
+  "h": 25
+ },
+ "particles/sesame-1": {
+  "w": 36,
+  "h": 24
+ },
+ "particles/sesame-2": {
+  "w": 37,
+  "h": 22
+ },
+ "particles/sesame-3": {
+  "w": 30,
+  "h": 29
+ },
+ "particles/sesame-4": {
+  "w": 32,
+  "h": 28
+ },
+ "particles/sesame-5": {
+  "w": 36,
+  "h": 25
+ }
+}
