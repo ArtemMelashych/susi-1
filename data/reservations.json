@@ -1,0 +1,26 @@
+{
+  "_info": "Demo-Reservierungen. Plätze: s1–s21 = Theke 1–21, n1–n3 = Nische 1–3. 'ab' = Beginn, jede Reservierung belegt den Platz 'dauerMinuten' lang. 'taeglich' gilt für jeden Tag, 'datum' zusätzlich nur an diesem Tag (JJJJ-MM-TT).",
+  "dauerMinuten": 120,
+  "taeglich": [
+    { "platz": "s2", "ab": "21:00" },
+    { "platz": "s6", "ab": "20:00" },
+    { "platz": "s7", "ab": "20:00" },
+    { "platz": "s10", "ab": "18:00" },
+    { "platz": "s15", "ab": "19:30" },
+    { "platz": "s16", "ab": "19:30" },
+    { "platz": "s19", "ab": "17:30" },
+    { "platz": "n2", "ab": "19:00" }
+  ],
+  "datum": {
+    "2026-12-24": [
+      { "platz": "n1", "ab": "17:00" },
+      { "platz": "n3", "ab": "18:30" }
+    ],
+    "2026-12-31": [
+      { "platz": "n1", "ab": "20:00" },
+      { "platz": "n3", "ab": "20:00" },
+      { "platz": "s11", "ab": "20:00" },
+      { "platz": "s12", "ab": "20:00" }
+    ]
+  }
+}
