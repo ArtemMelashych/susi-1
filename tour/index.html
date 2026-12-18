@@ -27,7 +27,14 @@
   .error{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:26px;background:#1a1510;z-index:4}.error strong{font-size:22px}.error p{color:var(--dim)}
   [hidden]{display:none!important}
   /* on the site: no mini map, no hint box */
-  .map,.guide{display:none!important}
+  .map,.guide,.identity{display:none!important}
+  body .seg{grid-column:2}body .tools{grid-column:3}
+  @media(max-width:720px){body .seg{grid-row:1;grid-column:1}body .tools{grid-column:2}}
+  /* on the site: one line with the close button (top 20px, 44px high) */
+  body.embedded header{padding-top:20px!important;grid-template-rows:44px;align-items:center}
+  body.embedded .tool{width:44px;height:44px}
+  @media(min-width:721px){body.embedded header{padding-left:calc(4vw + 64px)}}
+  @media(max-width:720px){body.embedded header{padding-left:4vw}}
   @media(pointer:coarse){body.walking .move{display:grid}}
   @media(max-width:720px){header{padding:14px;grid-template-columns:1fr auto;gap:9px}.identity{gap:8px}.mark{width:32px;height:32px;border-radius:8px}.mark svg{width:19px;height:19px}h1{font-size:23px}.subtitle{font-size:10px}.seg{grid-row:2;grid-column:1/-1;justify-self:start}.seg button{padding:7px 12px}.tool{width:35px;height:35px}.guide{left:12px;bottom:max(12px,env(safe-area-inset-bottom));padding:8px 9px;max-width:calc(100vw - 174px)}.guide strong{font-size:12px}.guide span{font-size:11px}.map{width:148px;right:12px;bottom:max(12px,env(safe-area-inset-bottom))}.map-head{padding:8px 9px;font-size:12px}.spots{margin:4px 5px 6px;gap:2px}.spots button{font-size:9px}.toast{bottom:134px;max-width:85vw;width:max-content}}
   @media(max-height:460px){header{padding:10px 14px}.map{width:158px;bottom:10px;right:14px}.guide{bottom:10px;left:14px}.move{bottom:62px}}
@@ -903,7 +910,7 @@ function fitCanvas(){
 function camera(now){
   let nextEye,nextTarget;
   if(mode==='overview'){
-    const distance=Math.max(17.05,21.1/Math.max(.38,aspect*1.10))*zoom;
+    const distance=Math.max(17.05,(aspect<.8?24.2:21.1)/Math.max(.38,aspect*1.10))*zoom;
     const horizontal=distance*Math.cos(elevation);
     nextEye=[FOCUS[0]+horizontal*Math.sin(azimuth),FOCUS[1]+distance*Math.sin(elevation),FOCUS[2]+horizontal*Math.cos(azimuth)];
     nextTarget=FOCUS;
